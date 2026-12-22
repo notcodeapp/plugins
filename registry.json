@@ -1,0 +1,95 @@
+{
+  "name": "NotCode Official Plugins Registry",
+  "version": "1",
+  "homepage": "https://notcodeai.site/plugins.html",
+  "plugins": [
+    {
+      "id": "notcode.theme-cyber-mint",
+      "name": "Cyber Mint Theme",
+      "version": "1.2.0",
+      "publisher": "NotCode",
+      "description": "Фирменная неоново-мятная тема с повышенным контрастом для кода, карточек и консоли.",
+      "source": "notcode",
+      "compatibility": "full",
+      "categories": ["Темы", "Интерфейс"],
+      "license": "MIT",
+      "repository": "https://github.com/notcodeapp/plugins",
+      "homepage": "https://notcodeai.site/plugins.html",
+      "contributes": {
+        "theme": {
+          "name": "Cyber Mint",
+          "base": "dark",
+          "colors": {
+            "background": "#0D1311",
+            "sidebar": "#090E0C",
+            "surface": "#141D19",
+            "divider": "#24352D",
+            "text": "#EAF4EE",
+            "muted": "#8BA396",
+            "accent": "#43EC99",
+            "onAccent": "#04140B"
+          }
+        },
+        "css": ".marketplace-card:hover { border-color: rgba(67, 236, 153, 0.55); box-shadow: 0 0 0 1px rgba(67, 236, 153, 0.16); }"
+      }
+    },
+    {
+      "id": "notcode.git-pro-skills",
+      "name": "Git Pro Toolkit",
+      "version": "1.4.0",
+      "publisher": "NotCode",
+      "description": "Команды /commit, /review, /branch и правила безопасного Git для ИИ-агента.",
+      "source": "notcode",
+      "compatibility": "full",
+      "categories": ["Git и VCS", "ИИ-агенты"],
+      "license": "MIT",
+      "repository": "https://github.com/notcodeapp/plugins",
+      "homepage": "https://notcodeai.site/plugins.html",
+      "contributes": {
+        "commands": [
+          { "id": "git.commit", "slash": "/commit", "title": "Сгенерировать коммит", "prompt": "Изучи git diff --staged и предложи лаконичное сообщение в формате Conventional Commits." },
+          { "id": "git.review", "slash": "/review", "title": "Ревью изменений", "prompt": "Проведи код-ревью текущих незакоммиченных изменений: отметь баги, крайние случаи и утечки секретов." },
+          { "id": "git.branch", "slash": "/branch", "title": "Имя ветки и PR", "prompt": "Предложи короткое имя ветки и описание Pull Request по текущей задаче." }
+        ],
+        "skills": [
+          {
+            "name": "Git Safety & Conventional Commits",
+            "description": "Соблюдает чистые коммиты и никогда не ломает историю.",
+            "body": "Всегда проверяй git status и diff перед коммитом. Используй формат type(scope): description. Никогда не коммить секреты."
+          }
+        ],
+        "ui": {
+          "welcomeHint": "Доступны команды /commit, /review и /branch",
+          "cards": [
+            { "title": "Git Ревью", "body": "Проверь diff перед коммитом через /review", "actionCommand": "/review" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "notcode.ui-compact-cards",
+      "name": "Compact UI & Quick Actions",
+      "version": "1.1.0",
+      "publisher": "NotCode",
+      "description": "Компактные отступы панелей, скруглённые карточки и быстрые кнопки промптов.",
+      "source": "notcode",
+      "compatibility": "full",
+      "categories": ["Интерфейс"],
+      "license": "MIT",
+      "repository": "https://github.com/notcodeapp/plugins",
+      "homepage": "https://notcodeai.site/plugins.html",
+      "contributes": {
+        "css": ".mp-row { padding: 7px 10px; } .message { border-radius: 12px; }",
+        "ui": {
+          "welcomeHint": "Компактный режим интерфейса активен",
+          "cards": [
+            { "title": "Быстрые тесты", "body": "Запусти проверку сборки и тестов проекта", "actionCommand": "/check" }
+          ]
+        },
+        "commands": [
+          { "id": "ui.check", "slash": "/check", "title": "Проверить проект", "prompt": "Найди команды сборки и тестов в проекте, запусти их и кратко разбери результат." }
+        ]
+      }
+    }
+  ]
+}

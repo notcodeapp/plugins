@@ -1,0 +1,28 @@
+{
+  "id": "example.emerald-theme",
+  "name": "Emerald Night Theme",
+  "version": "1.0.0",
+  "publisher": "Example Author",
+  "description": "Пример плагина-темы с кастомным CSS для NotCode Desktop и Android.",
+  "source": "notcode",
+  "compatibility": "full",
+  "categories": ["Темы", "Интерфейс"],
+  "license": "MIT",
+  "contributes": {
+    "theme": {
+      "name": "Emerald Night",
+      "base": "dark",
+      "colors": {
+        "background": "#0E1412",
+        "sidebar": "#0A0F0D",
+        "surface": "#16201C",
+        "divider": "#263630",
+        "text": "#EAF4EE",
+        "muted": "#8DA396",
+        "accent": "#43EC99",
+        "onAccent": "#04140B"
+      }
+    },
+    "css": ".marketplace-card:hover { border-color: rgba(67, 236, 153, 0.55); }"
+  }
+}

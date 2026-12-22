@@ -1,0 +1,28 @@
+{
+  "id": "example.claude-skill-pack",
+  "name": "Clean Architecture Skill",
+  "version": "1.0.0",
+  "publisher": "Example Author",
+  "description": "Пример адаптации Claude Code SKILL.md в плагин NotCode с командой /arch.",
+  "source": "claude",
+  "compatibility": "skills",
+  "categories": ["ИИ-агенты", "Claude Code"],
+  "license": "MIT",
+  "contributes": {
+    "commands": [
+      {
+        "id": "arch.review",
+        "slash": "/arch",
+        "title": "Проверка архитектуры",
+        "prompt": "Проверь разделение слоёв, зависимости и циклические импорты в текущем проекте."
+      }
+    ],
+    "skills": [
+      {
+        "name": "Clean Architecture",
+        "description": "Простые границы модулей без лишней вложенности",
+        "body": "Держи бизнес-логику отдельно от UI и транспорта. Избегай преждевременных абстракций."
+      }
+    ]
+  }
+}
